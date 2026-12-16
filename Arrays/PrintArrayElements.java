@@ -1,4 +1,4 @@
-/* Day 1 – Question 1: Print Array Elements
+/* Question 1: Print Array Elements
 Step 1. Array kya hai?
 int arr[] = {10, 20, 30, 40, 50};
 
