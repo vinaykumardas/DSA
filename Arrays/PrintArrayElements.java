@@ -38,16 +38,18 @@ Step 2. Java code samjho */
 public class Main {
     public static void main(String[] args) {
 
-        int arr[] = {10, 20, 30, 40, 50}
-            System.out.println(arr[10]);
-            System.out.println(arr[20]);
-            System.out.println(arr[30]);
-            System.out.println(arr[40]);
-           System.out.println(arr[50]);
-        }
+        int arr[] = {10, 20, 30, 40, 50};
+
+        System.out.println(arr[0]);
+        System.out.println(arr[1]);
+        System.out.println(arr[2]);
+        System.out.println(arr[3]);
+        System.out.println(arr[4]);
     }
+}
 
 // Method 2
+
 
 public class Main {
     public static void main(String[] args) {
@@ -59,7 +61,6 @@ public class Main {
         }
     }
 }
-
 
 
 /* Step 3. Har line ka meaning
